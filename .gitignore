@@ -1,0 +1,11 @@
+# Gercek sifreler icerir - ASLA commit etmeyin
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+
+# Veritabani ve uretilen veri (ornek olarak birlikte gelen data/logs.jsonl haric)
+data/feedback.db
+data/ioc.db
+data/ui_settings.json

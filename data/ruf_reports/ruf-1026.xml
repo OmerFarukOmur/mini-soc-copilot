@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feedback>
+  <report_metadata>
+    <org_name>MockMailProvider</org_name>
+    <report_id>ruf-1026</report_id>
+    <date_range>
+      <begin>1783959934</begin>
+      <end>1783963534</end>
+    </date_range>
+  </report_metadata>
+  <policy_published>
+    <domain>sirket.com.tr</domain>
+    <adkim>r</adkim>
+    <aspf>r</aspf>
+    <p>reject</p>
+    <pct>100</pct>
+  </policy_published>
+  <record>
+    <row>
+      <source_ip>89.248.165.74</source_ip>
+      <count>1</count>
+      <policy_evaluated>
+        <disposition>reject</disposition>
+        <dkim>fail</dkim>
+        <spf>fail</spf>
+      </policy_evaluated>
+    </row>
+    <identifiers>
+      <header_from>sirket.com.tr</header_from>
+    </identifiers>
+  </record>
+</feedback>

@@ -1,0 +1,12 @@
+{
+  "192.168.1.10": {"name": "Domain Controller", "criticality": "Kritik", "department": "IT"},
+  "192.168.1.20": {"name": "Muhasebe Sunucusu", "criticality": "Yüksek", "department": "Finans"},
+  "192.168.1.30": {"name": "Web Sunucusu (DMZ)", "criticality": "Yüksek", "department": "IT"},
+  "192.168.1.40": {"name": "Mail Sunucusu", "criticality": "Yüksek", "department": "IT"},
+  "192.168.1.50": {"name": "İK Veritabanı Sunucusu", "criticality": "Kritik", "department": "İnsan Kaynakları"},
+  "192.168.1.60": {"name": "Ar-Ge Dosya Sunucusu", "criticality": "Kritik", "department": "Ar-Ge"},
+  "192.168.1.70": {"name": "Yazıcı / Baskı Sunucusu", "criticality": "Düşük", "department": "Genel"},
+  "192.168.1.80": {"name": "Yönetici Laptop - CFO", "criticality": "Yüksek", "department": "Yönetim"},
+  "192.168.1.90": {"name": "Misafir Wi-Fi Ağ Geçidi", "criticality": "Düşük", "department": "Genel"},
+  "192.168.1.100": {"name": "Yedekleme (Backup) Sunucusu", "criticality": "Kritik", "department": "IT"}
+}
